@@ -3,6 +3,8 @@
 Linux 5.4 (Allwinner Tina SDK) for the HZ-B500, a 1024×600 head unit built on
 the Allwinner F133-B (D1s): one T-Head C906 RISC-V core with 64 MiB RAM.
 
+**Consider switching to more modern linux port: [HZ-B500-buildroot](https://github.com/Gamadril/hz-b500-buildroot)**
+
 Linux runs from an **SD card**; the stock Melis firmware stays untouched in the
 internal flash, so removing the card returns to the original system. The
 [Hackaday project](https://hackaday.io/project/205793-reverse-engineering-f133d1s-device)
